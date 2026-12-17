@@ -61,6 +61,10 @@ public class SecurityConfig {
                 .csrfTokenRepository(
                     CookieCsrfTokenRepository.withHttpOnlyFalse()
                 )
+                .ignoringRequestMatchers(
+                    "/api/auth/register",
+                    "/api/auth/login"
+                )
             )
 
             .sessionManagement(session -> session
@@ -70,20 +74,11 @@ public class SecurityConfig {
             .authenticationProvider(authenticationProvider())
 
             .authorizeHttpRequests(auth -> auth
-
                 .requestMatchers("/api/auth/**").permitAll()
-
                 .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
-
-                .requestMatchers("/api/learner/**")
-                    .hasRole("LEARNER")
-
-                .requestMatchers("/api/contributor/**")
-                    .hasRole("CONTRIBUTOR")
-
-                .requestMatchers("/api/reviewer/**")
-                    .hasRole("REVIEWER")
-
+                .requestMatchers("/api/learner/**").hasRole("LEARNER")
+                .requestMatchers("/api/contributor/**").hasRole("CONTRIBUTOR")
+                .requestMatchers("/api/reviewer/**").hasRole("REVIEWER")
                 .anyRequest().authenticated()
             )
 
