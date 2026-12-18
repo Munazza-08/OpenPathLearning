@@ -64,9 +64,9 @@ public ResponseEntity<ContributorResourceResponse> getResourceById(
             @RequestPart(value = "file", required = false) MultipartFile file)
             throws IOException {
 
-        // Temporary debugging statements
-        System.out.println("File part received: " + (file != null));
-        System.out.println("File empty: " + (file == null || file.isEmpty()));
+//        // Temporary debugging statements
+//        System.out.println("File part received: " + (file != null));
+//        System.out.println("File empty: " + (file == null || file.isEmpty()));
 
         String response = contributorService.submitResource(request, file);
 

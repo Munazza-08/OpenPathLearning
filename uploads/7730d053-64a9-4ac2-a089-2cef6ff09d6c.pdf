@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2131 >> stream
+BT
+/F1 10 Tf
+48 752 Td
+14 TL
+/F2 15 Tf
+(Shaik Amatul Aleem Munazza) Tj
+T*
+/F1 10 Tf
+(Backend-Focused Full Stack Developer) Tj
+T*
+(Education: B.Tech in Computer Science & Engineering, PVPSIT \(Graduation: 2028\)) Tj
+T*
+(GitHub: https://github.com/Munazza-08) Tj
+T*
+(LeetCode: https://leetcode.com/u/MunazzaSK/) Tj
+T*
+(CodeChef: https://codechef.com/users/avid_hearth_15) Tj
+T*
+(HackerRank: https://hackerrank.com/profile/munazzashaik_te1) Tj
+T*
+(----------------------------------------------------------------------------) Tj
+T*
+(TECHNICAL SKILLS) Tj
+T*
+(Programming : Java, Python, JavaScript) Tj
+T*
+(Backend     : Node.js, Express.js, Java Servlets, Spring Framework, REST APIs) Tj
+T*
+(Frontend    : HTML, CSS, React.js) Tj
+T*
+(Databases   : MySQL, MongoDB) Tj
+T*
+(Tools       : Git, GitHub, Postman, VS Code, Eclipse) Tj
+T*
+(----------------------------------------------------------------------------) Tj
+T*
+(PROJECTS) Tj
+T*
+(1. BloodConnect \(Live & Deployed\) | React, Node.js, Express.js, MongoDB) Tj
+T*
+(   Blood donation and emergency blood request platform connecting hospitals,) Tj
+T*
+(   blood banks, and donors with role-based auth and urgency prioritization.) Tj
+T*
+(   GitHub: https://github.com/Munazza-08/BloodConnect2.0) Tj
+T*
+(   Live:   https://blood-connect20-44fnjgkdi-munazza5.vercel.app/) Tj
+T*
+() Tj
+T*
+(2. Smart Attendance ML | Python, FastAPI, Node.js, Express.js, ML) Tj
+T*
+(   Predicts students at risk of falling below attendance requirements.) Tj
+T*
+(   GitHub: https://github.com/Munazza-08/Smart_Attendance_ML) Tj
+T*
+() Tj
+T*
+(3. Student Track - Face Attendance System | React, Node, Express, MongoDB,) Tj
+T*
+(   Python, Flask, OpenCV) Tj
+T*
+(   Facial recognition attendance tracking with role-based dashboards.) Tj
+T*
+(   GitHub: https://github.com/venu-06/student_track) Tj
+T*
+() Tj
+T*
+(4. LinkShort \(In Development\) | React, Node.js, Express.js, MySQL) Tj
+T*
+(   URL shortener application with click activity tracking.) Tj
+T*
+(----------------------------------------------------------------------------) Tj
+T*
+(Draft resume generated from portfolio details. Replace with final PDF.) Tj
+T*
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002434 00000 n 
+0000002504 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2579
+%%EOF

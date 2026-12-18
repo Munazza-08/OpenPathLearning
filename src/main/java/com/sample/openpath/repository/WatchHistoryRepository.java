@@ -17,4 +17,9 @@ public interface WatchHistoryRepository
 
     List<WatchHistory> findByUserUserIdAndCompletedFalse(
             Long userId);
+    long countByUserUserId(Long userId);
+
+    List<WatchHistory> findTop5ByUserUserIdOrderByLastAccessedAtDesc(
+            Long userId
+    );
 }

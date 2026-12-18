@@ -1,5 +1,7 @@
 
 package com.sample.openpath.model;
+import java.util.Set;
+import java.util.HashSet;
 
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -32,4 +34,11 @@ public class LearnerPreference {
 
     @Column(name = "internet_speed", precision = 10, scale = 2)
     private BigDecimal internetSpeed;
+    @ManyToMany
+    @JoinTable(
+        name = "learner_preferred_topics",
+        joinColumns = @JoinColumn(name = "preference_id"),
+        inverseJoinColumns = @JoinColumn(name = "topic_id")
+    )
+    private Set<Topic> preferredTopics = new HashSet<>();
 }

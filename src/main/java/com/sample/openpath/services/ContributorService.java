@@ -209,7 +209,9 @@ private User getLoggedInContributor() {
                     new RuntimeException("User not found"));
 
     if (user.getRole() != Role.CONTRIBUTOR) {
-        throw new AccessDeniedException("Only contributors can submit resources");
+    	throw new AccessDeniedException(
+    		    "Only contributors can access this operation"
+    		);
     }
 
     return user;

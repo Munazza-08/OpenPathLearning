@@ -20,4 +20,5 @@ public interface BookmarkRepository
 
     void deleteByUserUserIdAndResourceResourceId(
             Long userId, Long resourceId);
+    long countByUserUserId(Long userId);
 }
