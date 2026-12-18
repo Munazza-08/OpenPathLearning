@@ -44,7 +44,7 @@ public class Resource {
     @Column(name = "learning_level", nullable = false)
     private String learningLevel;
 
-    @Column(name = "file_url", nullable = false)
+    @Column(name = "file_url", nullable = false, length = 1000)
     private String fileUrl;
 
     @Column(name = "file_size_mb", precision = 10, scale = 2)

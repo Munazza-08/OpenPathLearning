@@ -24,7 +24,7 @@ import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
 import java.util.List;
-
+import com.sample.openpath.security.SpaCsrfTokenRequestHandler;
 @Configuration
 @RequiredArgsConstructor
 public class SecurityConfig {
@@ -58,15 +58,17 @@ public class SecurityConfig {
             .cors(cors -> cors.configurationSource(corsConfigurationSource()))
 
             .csrf(csrf -> csrf
-                .csrfTokenRepository(
-                    CookieCsrfTokenRepository.withHttpOnlyFalse()
-                )
-                .ignoringRequestMatchers(
-                    "/api/auth/register",
-                    "/api/auth/login"
-                )
-            )
-
+            	    .csrfTokenRepository(
+            	        CookieCsrfTokenRepository.withHttpOnlyFalse()
+            	    )
+            	    .csrfTokenRequestHandler(
+            	        new SpaCsrfTokenRequestHandler()
+            	    )
+            	    .ignoringRequestMatchers(
+            	        "/api/auth/register",
+            	        "/api/auth/login"
+            	    )
+            	)
             .sessionManagement(session -> session
                 .sessionCreationPolicy(SessionCreationPolicy.IF_REQUIRED)
             )

@@ -21,4 +21,14 @@ public interface ResourceRepository extends JpaRepository<Resource, Long> {
             String learningLevel,
             ResourceStatus status
     );
+    long countByContributorUserId(Long userId);
+
+    long countByContributorUserIdAndStatus(
+            Long userId,
+            ResourceStatus status
+    );
+
+    List<Resource> findTop5ByContributorUserIdOrderByResourceIdDesc(
+            Long userId
+    );
 }
