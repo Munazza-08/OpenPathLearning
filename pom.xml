@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.sample</groupId>
-	<artifactId>OpenPath</artifactId>
+	<artifactId>OpenPath-Learning</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>OpenPath</name>
+	<name>OpenPath-Learning</name>
 	<description/>
 	<url/>
 	<licenses>
